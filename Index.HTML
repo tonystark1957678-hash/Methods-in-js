@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methods in JS</title>
+</head>
+<body>
+    <h2>Javascript string method</h2>
+    <p>Basic methods</p>
+    <script>
+        
+        var str="AmAzInG";
+        document.write(str.toUpperCase());
+        document.write("<br>");
+        document.write(str.toLowerCase());
+        document.write("<br>");
+        document.write(str.startsWith('i'));
+        document.write("<br>");
+        var str1 = "I learnt about Methods";
+        var pattern=new RegExp("about");
+        var result=pattern.test(str1);
+        document.write(result)
+    </script>
+</body>
+</html>
+<!--
+c) Print `str.toLowerCase()` to convert to lowercase.
+
+d) Print `<br>` again.
+
+e) Print `str.startsWith('i')` to check if the string starts with 'i' (true/false).
+
+f) Print `<br>` again.
+
+6) Test method using Regular Expression:
+
+a) Create a string `str1 = "I learnt about Methods"`.
+
+b) Create a pattern using `new RegExp("about")`.
+
+c) Use `.test()` to check if the pattern exists in the string and store result in `res`.
+
+d) Print `res` (true/false).
+
+7) Close all tags properly.
+
+-->
